@@ -1,0 +1,4252 @@
+[
+  {
+    "id": 1,
+    "minute": 4,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      29.39,
+      11.16
+    ]
+  },
+  {
+    "id": 2,
+    "minute": 87,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      10.43,
+      33.75
+    ]
+  },
+  {
+    "id": 3,
+    "minute": 12,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      27.92,
+      48.16
+    ]
+  },
+  {
+    "id": 4,
+    "minute": 26,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      50.34,
+      35.94
+    ]
+  },
+  {
+    "id": 5,
+    "minute": 1,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      83.78,
+      27.22
+    ]
+  },
+  {
+    "id": 6,
+    "minute": 28,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      12.27,
+      30.39
+    ]
+  },
+  {
+    "id": 7,
+    "minute": 45,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      31.74,
+      3.48
+    ]
+  },
+  {
+    "id": 8,
+    "minute": 69,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      116.77,
+      30.28
+    ]
+  },
+  {
+    "id": 9,
+    "minute": 38,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      106.25,
+      28.93
+    ]
+  },
+  {
+    "id": 10,
+    "minute": 9,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      79.35,
+      61.85
+    ]
+  },
+  {
+    "id": 11,
+    "minute": 30,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      45.62,
+      36.27
+    ]
+  },
+  {
+    "id": 12,
+    "minute": 21,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      42.63,
+      53.61
+    ]
+  },
+  {
+    "id": 13,
+    "minute": 78,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      64.1,
+      19.58
+    ]
+  },
+  {
+    "id": 14,
+    "minute": 49,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      118.74,
+      51.2
+    ]
+  },
+  {
+    "id": 15,
+    "minute": 29,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      101.14,
+      62.08
+    ]
+  },
+  {
+    "id": 16,
+    "minute": 5,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      48.14,
+      5.3
+    ]
+  },
+  {
+    "id": 17,
+    "minute": 41,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      78.65,
+      31.65
+    ]
+  },
+  {
+    "id": 18,
+    "minute": 19,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      16.76,
+      59.6
+    ]
+  },
+  {
+    "id": 19,
+    "minute": 34,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      51.41,
+      46.68
+    ]
+  },
+  {
+    "id": 20,
+    "minute": 29,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      61.14,
+      7.27
+    ]
+  },
+  {
+    "id": 21,
+    "minute": 15,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      75.29,
+      63.37
+    ]
+  },
+  {
+    "id": 22,
+    "minute": 77,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      46.17,
+      47.67
+    ]
+  },
+  {
+    "id": 23,
+    "minute": 68,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      116.53,
+      68.86
+    ]
+  },
+  {
+    "id": 24,
+    "minute": 88,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      81.81,
+      42.96
+    ]
+  },
+  {
+    "id": 25,
+    "minute": 83,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      13.39,
+      34.78
+    ]
+  },
+  {
+    "id": 26,
+    "minute": 1,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      116.63,
+      60.96
+    ]
+  },
+  {
+    "id": 27,
+    "minute": 14,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      101.0,
+      40.61
+    ]
+  },
+  {
+    "id": 28,
+    "minute": 20,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      91.5,
+      43.15
+    ]
+  },
+  {
+    "id": 29,
+    "minute": 1,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      38.9,
+      1.56
+    ]
+  },
+  {
+    "id": 30,
+    "minute": 40,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      6.95,
+      70.24
+    ]
+  },
+  {
+    "id": 31,
+    "minute": 11,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      97.92,
+      78.24
+    ]
+  },
+  {
+    "id": 32,
+    "minute": 17,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      79.17,
+      75.75
+    ]
+  },
+  {
+    "id": 33,
+    "minute": 34,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      104.69,
+      33.85
+    ]
+  },
+  {
+    "id": 34,
+    "minute": 70,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      85.55,
+      31.92
+    ]
+  },
+  {
+    "id": 35,
+    "minute": 57,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      54.18,
+      19.83
+    ]
+  },
+  {
+    "id": 36,
+    "minute": 44,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      70.6,
+      18.41
+    ]
+  },
+  {
+    "id": 37,
+    "minute": 1,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      84.94,
+      4.71
+    ]
+  },
+  {
+    "id": 38,
+    "minute": 5,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      8.5,
+      19.04
+    ]
+  },
+  {
+    "id": 39,
+    "minute": 28,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      15.88,
+      74.84
+    ]
+  },
+  {
+    "id": 40,
+    "minute": 74,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      29.16,
+      37.84
+    ]
+  },
+  {
+    "id": 41,
+    "minute": 25,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      11.63,
+      34.48
+    ]
+  },
+  {
+    "id": 42,
+    "minute": 53,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      103.66,
+      4.33
+    ]
+  },
+  {
+    "id": 43,
+    "minute": 8,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      87.39,
+      64.05
+    ]
+  },
+  {
+    "id": 44,
+    "minute": 32,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      22.83,
+      35.89
+    ]
+  },
+  {
+    "id": 45,
+    "minute": 24,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      55.52,
+      69.96
+    ]
+  },
+  {
+    "id": 46,
+    "minute": 57,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      11.75,
+      52.17
+    ]
+  },
+  {
+    "id": 47,
+    "minute": 2,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      111.16,
+      67.9
+    ]
+  },
+  {
+    "id": 48,
+    "minute": 53,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      57.76,
+      69.17
+    ]
+  },
+  {
+    "id": 49,
+    "minute": 22,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      0.26,
+      31.23
+    ]
+  },
+  {
+    "id": 50,
+    "minute": 37,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      83.59,
+      58.44
+    ]
+  },
+  {
+    "id": 51,
+    "minute": 85,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      18.58,
+      23.74
+    ]
+  },
+  {
+    "id": 52,
+    "minute": 75,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      7.31,
+      25.09
+    ]
+  },
+  {
+    "id": 53,
+    "minute": 75,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      60.34,
+      68.22
+    ]
+  },
+  {
+    "id": 54,
+    "minute": 8,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      9.61,
+      14.87
+    ]
+  },
+  {
+    "id": 55,
+    "minute": 9,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      48.45,
+      75.33
+    ]
+  },
+  {
+    "id": 56,
+    "minute": 32,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      71.34,
+      49.55
+    ]
+  },
+  {
+    "id": 57,
+    "minute": 85,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      67.83,
+      25.31
+    ]
+  },
+  {
+    "id": 58,
+    "minute": 27,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      28.64,
+      31.66
+    ]
+  },
+  {
+    "id": 59,
+    "minute": 59,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      111.48,
+      74.86
+    ]
+  },
+  {
+    "id": 60,
+    "minute": 59,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      119.81,
+      79.69
+    ]
+  },
+  {
+    "id": 61,
+    "minute": 69,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      60.71,
+      10.6
+    ]
+  },
+  {
+    "id": 62,
+    "minute": 9,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      44.34,
+      12.62
+    ]
+  },
+  {
+    "id": 63,
+    "minute": 39,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      118.06,
+      64.57
+    ]
+  },
+  {
+    "id": 64,
+    "minute": 2,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      35.93,
+      53.07
+    ]
+  },
+  {
+    "id": 65,
+    "minute": 34,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      106.77,
+      59.39
+    ]
+  },
+  {
+    "id": 66,
+    "minute": 35,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      72.58,
+      57.41
+    ]
+  },
+  {
+    "id": 67,
+    "minute": 88,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      60.65,
+      20.09
+    ]
+  },
+  {
+    "id": 68,
+    "minute": 12,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      99.52,
+      3.53
+    ]
+  },
+  {
+    "id": 69,
+    "minute": 17,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      19.39,
+      35.35
+    ]
+  },
+  {
+    "id": 70,
+    "minute": 72,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      13.42,
+      75.6
+    ]
+  },
+  {
+    "id": 71,
+    "minute": 70,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      100.15,
+      46.6
+    ]
+  },
+  {
+    "id": 72,
+    "minute": 56,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      5.02,
+      29.17
+    ]
+  },
+  {
+    "id": 73,
+    "minute": 46,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      81.85,
+      53.35
+    ]
+  },
+  {
+    "id": 74,
+    "minute": 72,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      116.86,
+      59.96
+    ]
+  },
+  {
+    "id": 75,
+    "minute": 21,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      105.77,
+      1.98
+    ]
+  },
+  {
+    "id": 76,
+    "minute": 53,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      32.02,
+      62.99
+    ]
+  },
+  {
+    "id": 77,
+    "minute": 49,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      103.03,
+      17.79
+    ]
+  },
+  {
+    "id": 78,
+    "minute": 45,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      98.46,
+      69.71
+    ]
+  },
+  {
+    "id": 79,
+    "minute": 4,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      47.82,
+      22.29
+    ]
+  },
+  {
+    "id": 80,
+    "minute": 36,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      76.98,
+      31.97
+    ]
+  },
+  {
+    "id": 81,
+    "minute": 43,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      13.84,
+      77.63
+    ]
+  },
+  {
+    "id": 82,
+    "minute": 75,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      4.59,
+      47.73
+    ]
+  },
+  {
+    "id": 83,
+    "minute": 41,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      72.75,
+      40.91
+    ]
+  },
+  {
+    "id": 84,
+    "minute": 74,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      30.57,
+      56.7
+    ]
+  },
+  {
+    "id": 85,
+    "minute": 67,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      82.42,
+      75.22
+    ]
+  },
+  {
+    "id": 86,
+    "minute": 47,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      8.4,
+      53.14
+    ]
+  },
+  {
+    "id": 87,
+    "minute": 80,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      79.61,
+      9.97
+    ]
+  },
+  {
+    "id": 88,
+    "minute": 65,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      80.03,
+      26.09
+    ]
+  },
+  {
+    "id": 89,
+    "minute": 71,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      23.02,
+      53.19
+    ]
+  },
+  {
+    "id": 90,
+    "minute": 87,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      73.86,
+      24.08
+    ]
+  },
+  {
+    "id": 91,
+    "minute": 1,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      34.43,
+      34.39
+    ]
+  },
+  {
+    "id": 92,
+    "minute": 78,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      55.8,
+      35.37
+    ]
+  },
+  {
+    "id": 93,
+    "minute": 66,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      95.25,
+      76.79
+    ]
+  },
+  {
+    "id": 94,
+    "minute": 85,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      34.05,
+      53.11
+    ]
+  },
+  {
+    "id": 95,
+    "minute": 43,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      98.21,
+      60.09
+    ]
+  },
+  {
+    "id": 96,
+    "minute": 29,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      17.68,
+      3.7
+    ]
+  },
+  {
+    "id": 97,
+    "minute": 79,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      54.65,
+      70.89
+    ]
+  },
+  {
+    "id": 98,
+    "minute": 25,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      59.33,
+      19.52
+    ]
+  },
+  {
+    "id": 99,
+    "minute": 14,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      26.26,
+      64.33
+    ]
+  },
+  {
+    "id": 100,
+    "minute": 60,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      66.89,
+      73.4
+    ]
+  },
+  {
+    "id": 101,
+    "minute": 59,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      96.17,
+      53.41
+    ]
+  },
+  {
+    "id": 102,
+    "minute": 77,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      114.0,
+      71.31
+    ]
+  },
+  {
+    "id": 103,
+    "minute": 65,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      99.67,
+      43.83
+    ]
+  },
+  {
+    "id": 104,
+    "minute": 61,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      31.1,
+      19.78
+    ]
+  },
+  {
+    "id": 105,
+    "minute": 67,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      75.21,
+      21.97
+    ]
+  },
+  {
+    "id": 106,
+    "minute": 37,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      32.61,
+      25.58
+    ]
+  },
+  {
+    "id": 107,
+    "minute": 11,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      18.1,
+      30.64
+    ]
+  },
+  {
+    "id": 108,
+    "minute": 28,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      49.78,
+      26.47
+    ]
+  },
+  {
+    "id": 109,
+    "minute": 54,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      24.82,
+      33.61
+    ]
+  },
+  {
+    "id": 110,
+    "minute": 90,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      102.81,
+      61.25
+    ]
+  },
+  {
+    "id": 111,
+    "minute": 62,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      113.13,
+      23.89
+    ]
+  },
+  {
+    "id": 112,
+    "minute": 54,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      89.7,
+      43.69
+    ]
+  },
+  {
+    "id": 113,
+    "minute": 29,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      26.33,
+      34.87
+    ]
+  },
+  {
+    "id": 114,
+    "minute": 50,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      80.26,
+      63.85
+    ]
+  },
+  {
+    "id": 115,
+    "minute": 60,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      117.69,
+      42.73
+    ]
+  },
+  {
+    "id": 116,
+    "minute": 76,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      79.56,
+      6.72
+    ]
+  },
+  {
+    "id": 117,
+    "minute": 18,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      21.81,
+      20.81
+    ]
+  },
+  {
+    "id": 118,
+    "minute": 28,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      39.22,
+      60.9
+    ]
+  },
+  {
+    "id": 119,
+    "minute": 36,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      30.27,
+      6.55
+    ]
+  },
+  {
+    "id": 120,
+    "minute": 70,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      119.99,
+      28.0
+    ]
+  },
+  {
+    "id": 121,
+    "minute": 84,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      90.51,
+      75.97
+    ]
+  },
+  {
+    "id": 122,
+    "minute": 3,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      18.29,
+      10.1
+    ]
+  },
+  {
+    "id": 123,
+    "minute": 73,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      55.8,
+      20.5
+    ]
+  },
+  {
+    "id": 124,
+    "minute": 22,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      72.87,
+      59.83
+    ]
+  },
+  {
+    "id": 125,
+    "minute": 21,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      12.97,
+      2.05
+    ]
+  },
+  {
+    "id": 126,
+    "minute": 74,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      47.6,
+      57.2
+    ]
+  },
+  {
+    "id": 127,
+    "minute": 76,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      12.23,
+      61.8
+    ]
+  },
+  {
+    "id": 128,
+    "minute": 16,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      93.92,
+      27.78
+    ]
+  },
+  {
+    "id": 129,
+    "minute": 85,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      8.27,
+      51.8
+    ]
+  },
+  {
+    "id": 130,
+    "minute": 54,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      12.66,
+      76.86
+    ]
+  },
+  {
+    "id": 131,
+    "minute": 20,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      21.14,
+      41.74
+    ]
+  },
+  {
+    "id": 132,
+    "minute": 79,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      92.96,
+      37.19
+    ]
+  },
+  {
+    "id": 133,
+    "minute": 35,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      102.21,
+      66.46
+    ]
+  },
+  {
+    "id": 134,
+    "minute": 36,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      29.26,
+      37.18
+    ]
+  },
+  {
+    "id": 135,
+    "minute": 86,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      40.37,
+      39.54
+    ]
+  },
+  {
+    "id": 136,
+    "minute": 24,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      25.45,
+      63.83
+    ]
+  },
+  {
+    "id": 137,
+    "minute": 36,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      84.14,
+      22.1
+    ]
+  },
+  {
+    "id": 138,
+    "minute": 67,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      10.27,
+      57.61
+    ]
+  },
+  {
+    "id": 139,
+    "minute": 72,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      82.87,
+      51.67
+    ]
+  },
+  {
+    "id": 140,
+    "minute": 58,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      11.17,
+      17.73
+    ]
+  },
+  {
+    "id": 141,
+    "minute": 40,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      44.28,
+      44.28
+    ]
+  },
+  {
+    "id": 142,
+    "minute": 55,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      39.69,
+      56.23
+    ]
+  },
+  {
+    "id": 143,
+    "minute": 40,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      27.66,
+      57.7
+    ]
+  },
+  {
+    "id": 144,
+    "minute": 16,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      114.11,
+      55.21
+    ]
+  },
+  {
+    "id": 145,
+    "minute": 28,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      33.18,
+      47.17
+    ]
+  },
+  {
+    "id": 146,
+    "minute": 77,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      117.66,
+      66.61
+    ]
+  },
+  {
+    "id": 147,
+    "minute": 30,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      21.53,
+      1.13
+    ]
+  },
+  {
+    "id": 148,
+    "minute": 17,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      5.46,
+      4.36
+    ]
+  },
+  {
+    "id": 149,
+    "minute": 90,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      76.54,
+      60.22
+    ]
+  },
+  {
+    "id": 150,
+    "minute": 2,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      34.12,
+      38.3
+    ]
+  },
+  {
+    "id": 151,
+    "minute": 24,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      30.3,
+      68.94
+    ]
+  },
+  {
+    "id": 152,
+    "minute": 9,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      59.01,
+      46.16
+    ]
+  },
+  {
+    "id": 153,
+    "minute": 20,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      97.34,
+      75.93
+    ]
+  },
+  {
+    "id": 154,
+    "minute": 32,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      66.97,
+      33.29
+    ]
+  },
+  {
+    "id": 155,
+    "minute": 80,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      93.08,
+      30.43
+    ]
+  },
+  {
+    "id": 156,
+    "minute": 39,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      118.8,
+      24.43
+    ]
+  },
+  {
+    "id": 157,
+    "minute": 8,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      115.21,
+      7.94
+    ]
+  },
+  {
+    "id": 158,
+    "minute": 81,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      31.76,
+      6.49
+    ]
+  },
+  {
+    "id": 159,
+    "minute": 23,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      9.01,
+      0.21
+    ]
+  },
+  {
+    "id": 160,
+    "minute": 89,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      56.39,
+      2.61
+    ]
+  },
+  {
+    "id": 161,
+    "minute": 37,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      8.54,
+      18.67
+    ]
+  },
+  {
+    "id": 162,
+    "minute": 81,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      79.34,
+      74.69
+    ]
+  },
+  {
+    "id": 163,
+    "minute": 15,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      26.98,
+      11.92
+    ]
+  },
+  {
+    "id": 164,
+    "minute": 19,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      7.16,
+      63.41
+    ]
+  },
+  {
+    "id": 165,
+    "minute": 73,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      52.7,
+      37.5
+    ]
+  },
+  {
+    "id": 166,
+    "minute": 90,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      113.12,
+      40.04
+    ]
+  },
+  {
+    "id": 167,
+    "minute": 57,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      71.76,
+      71.15
+    ]
+  },
+  {
+    "id": 168,
+    "minute": 78,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      3.1,
+      18.31
+    ]
+  },
+  {
+    "id": 169,
+    "minute": 76,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      119.95,
+      53.78
+    ]
+  },
+  {
+    "id": 170,
+    "minute": 74,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      91.57,
+      14.02
+    ]
+  },
+  {
+    "id": 171,
+    "minute": 84,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      109.93,
+      14.52
+    ]
+  },
+  {
+    "id": 172,
+    "minute": 56,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      116.29,
+      37.6
+    ]
+  },
+  {
+    "id": 173,
+    "minute": 43,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      80.42,
+      68.62
+    ]
+  },
+  {
+    "id": 174,
+    "minute": 53,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      34.59,
+      75.62
+    ]
+  },
+  {
+    "id": 175,
+    "minute": 5,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      10.57,
+      20.19
+    ]
+  },
+  {
+    "id": 176,
+    "minute": 52,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      98.99,
+      0.09
+    ]
+  },
+  {
+    "id": 177,
+    "minute": 60,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      6.5,
+      41.48
+    ]
+  },
+  {
+    "id": 178,
+    "minute": 64,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      91.2,
+      16.28
+    ]
+  },
+  {
+    "id": 179,
+    "minute": 17,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      52.57,
+      55.86
+    ]
+  },
+  {
+    "id": 180,
+    "minute": 4,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      95.92,
+      56.78
+    ]
+  },
+  {
+    "id": 181,
+    "minute": 71,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      66.27,
+      7.46
+    ]
+  },
+  {
+    "id": 182,
+    "minute": 60,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      77.73,
+      12.32
+    ]
+  },
+  {
+    "id": 183,
+    "minute": 66,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      49.86,
+      38.6
+    ]
+  },
+  {
+    "id": 184,
+    "minute": 32,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      66.15,
+      30.69
+    ]
+  },
+  {
+    "id": 185,
+    "minute": 66,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      103.68,
+      22.1
+    ]
+  },
+  {
+    "id": 186,
+    "minute": 44,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      32.06,
+      0.21
+    ]
+  },
+  {
+    "id": 187,
+    "minute": 76,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      119.87,
+      39.17
+    ]
+  },
+  {
+    "id": 188,
+    "minute": 58,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      58.12,
+      26.6
+    ]
+  },
+  {
+    "id": 189,
+    "minute": 49,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      111.94,
+      69.57
+    ]
+  },
+  {
+    "id": 190,
+    "minute": 74,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      28.03,
+      62.04
+    ]
+  },
+  {
+    "id": 191,
+    "minute": 41,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      84.63,
+      64.91
+    ]
+  },
+  {
+    "id": 192,
+    "minute": 85,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      59.44,
+      2.96
+    ]
+  },
+  {
+    "id": 193,
+    "minute": 76,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      104.36,
+      69.94
+    ]
+  },
+  {
+    "id": 194,
+    "minute": 13,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      109.25,
+      1.23
+    ]
+  },
+  {
+    "id": 195,
+    "minute": 53,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      8.98,
+      62.52
+    ]
+  },
+  {
+    "id": 196,
+    "minute": 44,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      83.12,
+      51.99
+    ]
+  },
+  {
+    "id": 197,
+    "minute": 87,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      45.6,
+      25.33
+    ]
+  },
+  {
+    "id": 198,
+    "minute": 70,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      74.1,
+      18.78
+    ]
+  },
+  {
+    "id": 199,
+    "minute": 30,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      52.08,
+      7.88
+    ]
+  },
+  {
+    "id": 200,
+    "minute": 57,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      83.28,
+      72.27
+    ]
+  },
+  {
+    "id": 201,
+    "minute": 42,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      35.2,
+      29.99
+    ]
+  },
+  {
+    "id": 202,
+    "minute": 32,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      49.45,
+      54.54
+    ]
+  },
+  {
+    "id": 203,
+    "minute": 22,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      9.48,
+      69.67
+    ]
+  },
+  {
+    "id": 204,
+    "minute": 88,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      59.72,
+      46.65
+    ]
+  },
+  {
+    "id": 205,
+    "minute": 60,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      55.15,
+      53.35
+    ]
+  },
+  {
+    "id": 206,
+    "minute": 37,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      18.96,
+      35.34
+    ]
+  },
+  {
+    "id": 207,
+    "minute": 76,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      76.67,
+      33.94
+    ]
+  },
+  {
+    "id": 208,
+    "minute": 59,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      23.91,
+      30.78
+    ]
+  },
+  {
+    "id": 209,
+    "minute": 14,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      45.76,
+      28.72
+    ]
+  },
+  {
+    "id": 210,
+    "minute": 90,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      2.63,
+      66.4
+    ]
+  },
+  {
+    "id": 211,
+    "minute": 36,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      67.91,
+      54.86
+    ]
+  },
+  {
+    "id": 212,
+    "minute": 78,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      99.94,
+      72.23
+    ]
+  },
+  {
+    "id": 213,
+    "minute": 78,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      26.28,
+      15.21
+    ]
+  },
+  {
+    "id": 214,
+    "minute": 87,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      75.39,
+      72.27
+    ]
+  },
+  {
+    "id": 215,
+    "minute": 40,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      4.0,
+      29.19
+    ]
+  },
+  {
+    "id": 216,
+    "minute": 12,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      39.21,
+      33.24
+    ]
+  },
+  {
+    "id": 217,
+    "minute": 17,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      105.18,
+      29.27
+    ]
+  },
+  {
+    "id": 218,
+    "minute": 35,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      30.84,
+      65.98
+    ]
+  },
+  {
+    "id": 219,
+    "minute": 38,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      96.51,
+      37.47
+    ]
+  },
+  {
+    "id": 220,
+    "minute": 19,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      103.22,
+      57.94
+    ]
+  },
+  {
+    "id": 221,
+    "minute": 72,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      10.84,
+      31.57
+    ]
+  },
+  {
+    "id": 222,
+    "minute": 69,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      54.57,
+      53.83
+    ]
+  },
+  {
+    "id": 223,
+    "minute": 75,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      98.69,
+      75.22
+    ]
+  },
+  {
+    "id": 224,
+    "minute": 87,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      56.58,
+      49.56
+    ]
+  },
+  {
+    "id": 225,
+    "minute": 42,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      26.56,
+      5.06
+    ]
+  },
+  {
+    "id": 226,
+    "minute": 90,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      77.91,
+      9.33
+    ]
+  },
+  {
+    "id": 227,
+    "minute": 5,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      119.51,
+      9.29
+    ]
+  },
+  {
+    "id": 228,
+    "minute": 69,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      46.64,
+      29.68
+    ]
+  },
+  {
+    "id": 229,
+    "minute": 54,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      89.07,
+      12.36
+    ]
+  },
+  {
+    "id": 230,
+    "minute": 84,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      100.04,
+      49.25
+    ]
+  },
+  {
+    "id": 231,
+    "minute": 5,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      26.07,
+      35.58
+    ]
+  },
+  {
+    "id": 232,
+    "minute": 47,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      117.71,
+      29.39
+    ]
+  },
+  {
+    "id": 233,
+    "minute": 8,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      33.11,
+      77.46
+    ]
+  },
+  {
+    "id": 234,
+    "minute": 12,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      77.0,
+      47.77
+    ]
+  },
+  {
+    "id": 235,
+    "minute": 7,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      29.23,
+      10.07
+    ]
+  },
+  {
+    "id": 236,
+    "minute": 27,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      99.58,
+      44.34
+    ]
+  },
+  {
+    "id": 237,
+    "minute": 28,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Shot"
+    },
+    "location": [
+      39.43,
+      11.8
+    ]
+  },
+  {
+    "id": 238,
+    "minute": 1,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      103.01,
+      11.58
+    ]
+  },
+  {
+    "id": 239,
+    "minute": 70,
+    "player": {
+      "name": "Kevin De Bruyne"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      95.82,
+      8.79
+    ]
+  },
+  {
+    "id": 240,
+    "minute": 17,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      42.99,
+      63.07
+    ]
+  },
+  {
+    "id": 241,
+    "minute": 42,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      20.91,
+      4.19
+    ]
+  },
+  {
+    "id": 242,
+    "minute": 68,
+    "player": {
+      "name": "Bukayo Saka"
+    },
+    "team": {
+      "name": "Arsenal"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      89.48,
+      38.1
+    ]
+  },
+  {
+    "id": 243,
+    "minute": 66,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      13.09,
+      40.31
+    ]
+  },
+  {
+    "id": 244,
+    "minute": 6,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      36.2,
+      51.47
+    ]
+  },
+  {
+    "id": 245,
+    "minute": 8,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      101.68,
+      34.1
+    ]
+  },
+  {
+    "id": 246,
+    "minute": 63,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Carry"
+    },
+    "location": [
+      8.82,
+      6.46
+    ]
+  },
+  {
+    "id": 247,
+    "minute": 19,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Pass"
+    },
+    "location": [
+      15.14,
+      49.95
+    ]
+  },
+  {
+    "id": 248,
+    "minute": 71,
+    "player": {
+      "name": "Jude Bellingham"
+    },
+    "team": {
+      "name": "Real Madrid"
+    },
+    "type": {
+      "name": "Dribble"
+    },
+    "location": [
+      45.71,
+      47.79
+    ]
+  },
+  {
+    "id": 249,
+    "minute": 59,
+    "player": {
+      "name": "Erling Haaland"
+    },
+    "team": {
+      "name": "Manchester City"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      72.65,
+      7.93
+    ]
+  },
+  {
+    "id": 250,
+    "minute": 84,
+    "player": {
+      "name": "Lionel Messi"
+    },
+    "team": {
+      "name": "Inter Miami"
+    },
+    "type": {
+      "name": "Pressure"
+    },
+    "location": [
+      86.5,
+      17.2
+    ]
+  }
+]
